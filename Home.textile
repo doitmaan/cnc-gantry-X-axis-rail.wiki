@@ -43,3 +43,6 @@ options:
 
 ***
 
+calculating pitch and radius for a 6 -7 kg working load driven by a ball screw 
+
+
