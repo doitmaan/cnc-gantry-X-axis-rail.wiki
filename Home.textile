@@ -1,1 +1,17 @@
 *X-axis Rail Design Process*
+# Estimating the working Load
+
+***
+ this took place by Cading a conservative estimate for the working carriage to Obtain the Volume
+this was multiplied by 5 to obtain a higher level estimate to include the side supports and the lower support 
+
+volume = 0.5 meter cube
+
+<pre><code>add image</code></pre>
+***
+
+The next step would be to select the material to fulfill the desired constrains 
+# 350-degree celsius service temperature 
+* 100-degree celsius head shock 
+* foldable and weldable 
+* zero electrical conductivity or lower 
