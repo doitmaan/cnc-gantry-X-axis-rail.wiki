@@ -16,3 +16,30 @@ The next step would be to select the material to fulfill the desired constrains
 * foldable and weldable 
 * zero electrical conductivity or lower 
 <pre><code>add image</code></pre>
+
+***
+selecting the right drive system 
+options:
+# single ball screw 
+<pre><code>add image</code></pre>
+
+# double ball screw 
+<pre><code>add image</code></pre>
+
+# double rack and pinion 
+<pre><code>add image</code></pre>
+
+# single rack and pinion 
+<pre><code>add image</code></pre>
+
+# single lead screw 
+<pre><code>add image</code></pre>
+
+# double lead screw 
+<pre><code>add image</code></pre>
+
+
+
+
+***
+
